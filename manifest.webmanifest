@@ -1,0 +1,10 @@
+{
+  "name": "Holte",
+  "short_name": "Holte",
+  "description": "Read, play and explore books in the real world.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#047857",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
