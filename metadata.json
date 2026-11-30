@@ -1,0 +1,8 @@
+{
+  "name": "Holte",
+  "description": "A gamified reading experience that connects books to the real world. Level up by reading, find nearby libraries, and explore book settings on a map.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
