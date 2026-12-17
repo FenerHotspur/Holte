@@ -1,6 +1,6 @@
 # Holte
 
-**Web:** https://fenerhotspur.github.io/holte/ · **Android APK:** [Releases](../../releases/latest) (`Holte.apk`)
+**Web:** https://fenerhotspur.github.io/Holte/ · **Android APK:** [Releases](../../releases/latest) (`Holte.apk`)
 
 Kitapları oku, oyna ve gerçek dünyada keşfet — anahtar istemeyen, ücretsiz sürüm.
 Read, play and explore books in the real world — free, no API key needed.
