@@ -4,7 +4,7 @@ This file lets any developer or AI assistant (Claude, ChatGPT, Gemini, …) cont
 
 ## What it is
 Book app: reader (EPUB/PDF/TXT, Project Gutenberg), quiz levels, atlas, reviews, character chat, nearby libraries/bookshops (OpenStreetMap). Turkish, Danish, English. Key-free copy of Bbliotek: AI features use Pollinations.ai (no key, ~1 request per 30 s per device).
-Web: https://fenerhotspur.github.io/holte/ · Android APK via Releases.
+Web: https://fenerhotspur.github.io/Holte/ (case-sensitive path) · Android APK via Releases.
 
 ## Entry points
 - `index.html` → `index.tsx` → `App.tsx`
