@@ -232,10 +232,9 @@ const BookWorldMap: React.FC<Props> = ({ bookTitle, language, onVisitLocation, i
             >
                 <TileLayer
                     attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-                    url={isDarkMode 
-                        ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png" 
-                        : "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
-                    }
+                    url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+                    maxZoom={19}
+                    className={isDarkMode ? "map-dark" : "map-light"}
                 />
                 
                 <MapController locations={locations} />

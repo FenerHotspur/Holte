@@ -36,3 +36,8 @@
     
 .no-scrollbar::-webkit-scrollbar{display:none}
 .no-scrollbar{scrollbar-width:none}
+
+/* OpenStreetMap tiles, toned down to suit the page */
+.map-light { filter: saturate(.55) contrast(.96) brightness(1.03); }
+.map-dark { filter: invert(1) hue-rotate(180deg) saturate(.45) brightness(.9) contrast(.9); }
+.map-pale { filter: grayscale(1) contrast(.75) brightness(1.18); }
